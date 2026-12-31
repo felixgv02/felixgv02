@@ -11,7 +11,7 @@ I build applied AI and data systems.
 - **A PostgreSQL database on a Linux server I built** for BYU Alumni, converting a 16,000+ row Excel sheet, plus a Power BI alumni map tool and an ML model that predicts whether alumni still live at their listed address with 80% accuracy.
 - **30+ Power BI dashboards** at Ensign College using Snowflake and SQL, working with the data engineer on pipeline bugs and corrections while the warehouse was under construction.
 
-Building with Claude Code since 2024.
+Building with AI since 2024.
 
 ## Tools
 
