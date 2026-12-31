@@ -1,7 +1,7 @@
 # Hi, I'm Felix Gil Vega
 
 BYU computer science senior, machine learning emphasis, graduating April 2027.
-I build applied AI and data systems. Open to relocation, available June 2027.
+I build applied AI and data systems.
 
 ## What I've built
 
